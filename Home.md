@@ -10,10 +10,10 @@ Current features are:
 * opens a dialog to choose mask layer properties:
   * style options (default is inverted polygon renderer + border shading)
   * buffer around mask 
-  * filter labels of features falling outside area of interest
+  * filter labels of features falling outside area of interest (achieved by a $in_mask boolean filter on labeling placement options)
   * choose mask layer format (Memory or any OGR datasource)
  
 
-Manual pages
+User manual pages (TODO)
 
 Roadmap
