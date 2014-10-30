@@ -8,10 +8,10 @@ Current features are:
 * creates or modify a mask relying on current polygon selection (on active layer)
 * creates or modify a mask via a call of do_mask function so that mask can be called programmatically from other plugins
 * opens a dialog to choose mask layer properties:
-** style options (default is inverted polygon renderer + border shading)
-** buffer around mask 
-** filter labels of features falling outside area of interest
-** choose mask layer format (Memory or any OGR datasource)
+  * style options (default is inverted polygon renderer + border shading)
+  * buffer around mask 
+  * filter labels of features falling outside area of interest
+  * choose mask layer format (Memory or any OGR datasource)
  
 
 Manual pages
