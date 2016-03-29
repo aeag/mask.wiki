@@ -1,4 +1,4 @@
-# Welcome to the mask plugin wiki!
+# Welcome to the mask plugin homepage!
 
 Mask plugin was developped by Xavier Culos (AEAG) and contributed by Hugo Mercier (Oslandia) on funding by Agence de l'eau Adour Garonne. 
 
@@ -30,14 +30,27 @@ Current style relies on the inverted polygon renderer. Be aware that switching t
 It is possible to enlarge mask geometry by applying a buffer on it. Units parameters is the size of the buffer, in map units (meters for most projections)
 
 ### On the fly simplification
-
+This option allows to speed up map drawing, but can lead to artefacts in geometry that could change spatial intersection with labels. The algorithm deletes geometry vertices that are not usefull at a givescale to draw correctly the object. In clear, a tolerance of 1 pixel will keep only 1 node per pixel, raising it abover on pixel will start to be visible on screen. 
 ### Labeling filters
+Checking lines in that listbox will filter label drawing based on label position. If label anchor point is spatially falling inside mask feature, it will be displaied, otherwise it won't. 
+This is achieved thanks to python variables and functions that are added to qgis instance:
+* $mask_geometry : this is the geometry stored in one variable. You can use it to generate your own expressions (area, bounding box, spatial relations)
+* $in_mask() : this is a function that returns 0 or 1 if label is outside or inside mask feature. A layer label being spatially filtered will have that function filled and activated in label placement properties. it takes srid epsg code as an argument : in_mask(4326) 
+
+Filtering is operated using different spatial operators depending on geometry types (line, points or polygons) of labeled layers. An option allows to switch between differents algorithm, faster ones are using centroid and approximated computations, slower ones are using exact computations (PointOnSurface). 
+
 
 ### Output format
+Default output is memory layer.** A memory layer is not saved, except if you have Memory Layer plugin loaded.** We highly recommend it. 
+For some use case such as embedded layers or qgis server, memory layers can't be accessed when opening a project file. It is then usefull to save mask as ogr datasources (shp, sqlite, tab, gpkg, etc). We recommend then to keep the habit of storing that datasource along the project file, with the same base name, because masking maps belongs strongly to project use. Be aware too that it is not designed to support multi-user use cases. usingO OGR datasources could corrupt data. Memory layer saver datastream (a .qgs.mldata file) could also be corrupted with two users saving projects concurrently.
 
 ##In Atlas map generation workflow: autogenerate masks features
+QGIS can automate map generation based on a "coverage layer". It is a polygon layer that will be iterated to zoom on, pick some attributes to customize titles, pages names, styles and so on.  Having the ability to mask the coverage area can be done with symbology rules, but it's for advanced users. And that won't filter labels on the fly. 
+If mask plugin is loaded, and a mask has been set (please do not rename it), it will then automatically be applied to each Atlas iteration. Some issues existed in version <=1.4, please upgrade to solve them. 
 
 ##Call it from a plugin or python script of your own (API)
+Maks plugin is exposed to python with do_mask() call. It is then possible to code some process and call mask generation at some point. 
+It is especially usefull with place finder tools. 
 
 
 
