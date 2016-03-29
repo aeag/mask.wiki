@@ -47,7 +47,8 @@ Filtering is operated using different spatial operators depending on geometry ty
 ![label_display_widget](https://github.com/aeag/mask/blob/master/doc/in_mask_filter.png)
 
 ### Output format
-Default output is memory layer.** A memory layer is not saved, except if you have Memory Layer plugin loaded.** We highly recommend it. 
+Default output is memory layer.
+**A memory layer is not saved, except if you have Memory Layer plugin loaded**. We highly recommend it. 
 For some use case such as embedded layers or qgis server, memory layers can't be accessed when opening a project file. It is then useful to save mask as ogr datasources (shp, sqlite, tab, gpkg, etc). We recommend then to keep the habit of storing that datasource along the project file, with the same base name, because masking maps belongs strongly to project use. Be aware too that it is not designed to support multi-user use cases. usingO OGR datasources could corrupt data. Memory layer saver datastream (a .qgs.mldata file) could also be corrupted with two users saving projects concurrently.
 
 ##In Atlas map generation workflow: autogenerate masks features
