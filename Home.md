@@ -14,6 +14,7 @@ Current features are:
   * choose mask layer format (Memory or any OGR datasource)
  
 See tutorial video here [https://www.youtube.com/watch?v=u29yGSQhX2g](https://www.youtube.com/watch?v=u29yGSQhX2g)
+
 User manual pages (TODO)
 
 Roadmap
