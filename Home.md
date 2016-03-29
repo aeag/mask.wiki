@@ -18,15 +18,14 @@ See tutorial video here [https://www.youtube.com/watch?v=u29yGSQhX2g](https://ww
 #How to use it ?
 ##Quick mask
 1. Select some polygon feature(s) on a vector layer
-2. Hit Mask Button
+2. Hit Mask Button ![mask button icon](https://github.com/aeag/mask/blob/master/mask/aeag_mask.png)
 3. Choose mask properties (default should be just fine)
-
+![mask_properties.png](https://github.com/aeag/mask/blob/master/doc/mask_properties.png)
 ##Advanced properties
 
 ##In Atlas map generation workflow: autogenerate masks features
 
 ##Call it from a plugin or python script of your own (API)
-
 
 
 
