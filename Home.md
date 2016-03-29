@@ -13,7 +13,7 @@ Current features are:
   * filter labels of features falling outside area of interest (achieved by a $in_mask boolean filter on labeling placement options)
   * choose mask layer format (Memory or any OGR datasource)
  
-
+See tutorial video here [https://www.youtube.com/watch?v=u29yGSQhX2g](https://www.youtube.com/watch?v=u29yGSQhX2g)
 User manual pages (TODO)
 
 Roadmap
