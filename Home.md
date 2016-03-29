@@ -51,9 +51,10 @@ Default output is memory layer.
 **A memory layer is not saved, except if you have Memory Layer plugin loaded**. We highly recommend it. 
 For some use case such as embedded layers or qgis server, memory layers can't be accessed when opening a project file. It is then useful to save mask as ogr datasources (shp, sqlite, tab, gpkg, etc). We recommend then to keep the habit of storing that datasource along the project file, with the same base name, because masking maps belongs strongly to project use. Be aware too that it is not designed to support multi-user use cases. usingO OGR datasources could corrupt data. Memory layer saver datastream (a .qgs.mldata file) could also be corrupted with two users saving projects concurrently.
 
-##In Atlas map generation workflow: autogenerate masks features
+##In Atlas map generation workflow: autogenerate mask features
 QGIS can automate map generation based on a "coverage layer". It is a polygon layer that will be iterated to zoom on, pick some attributes to customize titles, pages names, styles and so on.  Having the ability to mask the coverage area can be done with symbology rules, but it's for advanced users. And that won't filter labels on the fly. 
 If mask plugin is loaded, and a mask has been set (please do not rename it), it will then automatically be applied to each Atlas iteration. Some issues existed in version <=1.4, please upgrade to solve them. 
+![atals overview](https://github.com/aeag/mask/blob/master/doc/atlas1.png)
 
 ##Call it from a plugin or python script of your own (API)
 Mask plugin is exposed to python. It is then possible to code some process and call mask generation at some point. 
