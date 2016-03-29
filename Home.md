@@ -30,9 +30,11 @@ This is QGis style chooser widget. You can save you style as a default for the p
 Current style relies on the inverted polygon renderer. Be aware that switching to another renderer will cover your zone of interest, not the area outside. 
 ### Buffer
 It is possible to enlarge mask geometry by applying a buffer on it. Units parameters is the size of the buffer, in map units (meters for most projections)
+[https://github.com/aeag/mask/blob/master/doc/buffered_mask.png](buffered mask)
 
 ### On the fly simplification
 This option allows to speed up map drawing, but can lead to artefacts in geometry that could change spatial intersection with labels. The algorithm deletes geometry vertices that are not usefull at a givescale to draw correctly the object. In clear, a tolerance of 1 pixel will keep only 1 node per pixel, raising it abover on pixel will start to be visible on screen. 
+
 ### Labeling filters
 Checking lines in that listbox will filter label drawing based on label position. If label anchor point is spatially falling inside mask feature, it will be displaied, otherwise it won't. 
 This is achieved thanks to python variables and functions that are added to qgis instance:
