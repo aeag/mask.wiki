@@ -2,7 +2,7 @@
 
 Mask plugin was developped by Xavier Culos (AEAG) and contributed by Hugo Mercier (Oslandia) on funding by Agence de l'eau Adour Garonne. 
 
-That tool is designed to help users to quickly generate cartographic masking layer to enlight an area of interest. 
+That tool is designed to help users to quickly generate cartographic masking layer to enlight an area of interest. French readers can find a brief story of its genesis [here](http://regishaubourg.net/2015/12/21/le-plugin-mask-dans-qgis-genese-dune-extension-python-bien-pratique/).
 
 Current features are:
 * creates or modify a mask relying on current polygon selection (on active layer)
