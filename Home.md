@@ -56,9 +56,10 @@ If mask plugin is loaded, and a mask has been set (please do not rename it), it 
 Mask plugin is exposed to python. It is then possible to code some process and call mask generation at some point. 
 It is especially useful with place finder tools.  
 example snippet using some existing WKT string to make a geometry
-`               from mask import aeag_mask
+```
+               from mask import aeag_mask
                 mymapcrs = 4326
                 masklayerName = 'mask_layer'
                 mygeometry = QgsGeometry.fromWkt(aWKTstring)
                 aeag_mask.do(mymapcrs, mygeometry, masklayerName)
-`
+```
